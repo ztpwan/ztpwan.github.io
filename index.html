@@ -1,140 +1,66 @@
-<!DOCTYPE html>
-<html lang="">
+<!doctype html>
+<html lang="zh-CN">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-    <title>李苒晴学习社</title>
-    <meta name="description" content="李苒晴学习社">
-    <meta name="keywords" content="李苒晴学习社">
-<link rel="shortcut icon" href="img/favicon.ico" type="image/x-icon">
-    <link rel="stylesheet" href="https://cdn.staticfile.org/twitter-bootstrap/4.4.1/css/bootstrap.min.css">
-    <link rel="stylesheet" href="https://cdn.staticfile.org/font-awesome/5.12.1/css/all.min.css">
-    <link rel="stylesheet" href="css/style.css">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/aplayer@1.10.1/dist/APlayer.min.css">
-
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f7f8fc">
+  <meta name="description" content="Liranqing ImageBed - Markdown 图片托管">
+  <title>图片托管中心 · Liranqing ImageBed</title>
+  <link rel="stylesheet" href="./style.css">
 </head>
-
 <body>
-    <div id="main" class="container">
-        <div class="row my-card justify-content-center">
-            <div class="col-lg-4 photo-bg"></div>
-            <div class="col-lg-8 card">
-                <h1>李苒晴学习社，满足您的学习需求</h1>
-<!-- 引入不蒜子计数 -->
-<script async src="//busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
-<center>
-</center>
+  <main class="shell">
+    <header class="topbar">
+      <a class="brand" href="./"><span class="brand-mark">L</span><span>Liranqing <b>ImageBed</b></span></a>
+      <span class="secure"><i></i> 私人管理 · 图片公开访问</span>
+    </header>
 
+    <section class="hero">
+      <p class="eyebrow">PERSONAL IMAGE HOSTING</p>
+      <h1>让图片分享更简单<span>.</span></h1>
+      <p class="sub">上传图片，自动生成 Markdown、HTML 和图片直链。</p>
+    </section>
 
-                <p>我们旨在为用户提供有价值的知识服务
-让大家花最少的时间，高效便捷地获得所需要的知识内容
-提升自身的技能和素养！倘大的世界
-只希望在学习的道路上伴你左右。
-                </p>
-                <p>
-                    最美的遇见，就是和爱学习的你一路同行<br>说明：如果需要下载原文档或实用工具及资源资料<br> 添加QQ：413752269<br> 
-理想阁论坛：www.li325.com<br>微信：GJY58TC <br> 
-                </p>
+    <section class="panel login-panel" id="loginPanel">
+      <div class="panel-title"><div><h2>管理员登录</h2><p>仅管理员可以上传、查看和删除图片。</p></div><span class="lock">⌑</span></div>
+      <form id="loginForm" class="login-row">
+        <label class="sr-only" for="password">管理员密码</label>
+        <input id="password" type="password" autocomplete="current-password" placeholder="输入 Cloudflare 管理员密码" required>
+        <button class="btn primary" type="submit">登录管理</button>
+      </form>
+      <p class="hint" id="loginHint">密码只保存在当前浏览器标签页，不会写入 GitHub。</p>
+    </section>
 
-                <p>微信公众号：李苒晴学习社（xtb360）</p>
-                <div class="row">
-                    <button id="kaygb-blog" class="btn btn-primary col-lg-4">李苒晴学习社</button>
-                    <a href="https://li325.com" id="kaygb-blog-a" target="_blank" class="btn btn-primary col-lg-4">理想阁论坛</a>
-                   
-                    <a href="https://mp.weixin.qq.com/s/8qzRuUCb0i1lFxMihKJFug" target="_blank" class="btn btn-secondary col-lg-4">精选文库中心</a>
-                    
-                    <a href="https://h5.lot-ml.com/ProductEn/Index/24d93f77695ef16f" target="_blank" class="btn btn-primary col-lg-4">正规个人流量卡</a>
-                    <a href="https://ym.ksjhaoka.com/?s=rt7xsQsJ750809" target="_blank" class="btn btn-primary col-lg-4">流量卡运营中心</a>
-
-                    <a href="https://li325.com" target="_blank" id="kaygb-mail-a" class="btn btn-success col-lg-4"> 理想阁论坛</a>
-                    <button id="kaygb-mail" class="btn btn-success col-lg-4">理想阁论坛</button>
-                </div>
-
-
-                <h4 class="mt-4">诚招代理，详情可咨询婷宝</h4>
-                <ul class="social mt-1">
-               <div class="showTime">当前时间：2012年3月15-20时35分16秒</div>
-<script>
-  var t = null;
-  t = setTimeout(time, 1000); //開始运行
-  function time() {
-    clearTimeout(t); //清除定时器
-    dt = new Date();
-    var y = dt.getFullYear();
-    var mt = dt.getMonth() + 1;
-    var day = dt.getDate();
-    var h = dt.getHours(); //获取时
-    var m = dt.getMinutes(); //获取分
-    var s = dt.getSeconds(); //获取秒
-    document.querySelector(".showTime").innerHTML =
-      "当前时间：" +
-      y +
-      "年" +
-      mt +
-      "月" +
-      day +
-      "-" +
-      h +
-      "时" +
-      m +
-      "分" +
-      s +
-      "秒";
-    t = setTimeout(time, 1000); //设定定时器，循环运行
-  }
-</script>
-
-
-                </ul>
-                <footer>                    <p>Copyright &copy;  2012 -2027 <a href="https://li325.com" target="_blank">理想阁 <a href="https://li325.com" target="_blank">技术支持：理想阁</a>
-
-                        <a href="https://li325.com" target="_blank" rel="nofollow"><img src="" style="width:50px;"></a>
-
-                    </p>
-                    </p>
-
-                </footer>
-            </div>
+    <section id="appPanel" hidden>
+      <section class="panel upload-panel">
+        <div class="panel-title"><div><h2>上传图片</h2><p>支持 PNG、JPG、GIF、WebP，单张最大 10 MB。</p></div><span class="pill">R2 STORAGE</span></div>
+        <input id="fileInput" type="file" accept="image/png,image/jpeg,image/gif,image/webp" multiple hidden>
+        <div id="dropzone" class="dropzone" tabindex="0" role="button" aria-label="选择或拖拽图片上传">
+          <div class="upload-icon">↑</div>
+          <strong>拖拽图片到这里</strong>
+          <span>或点击选择文件 · 支持多张上传</span>
+          <button class="btn outline" id="chooseBtn" type="button">选择图片</button>
         </div>
+        <div id="uploadStatus" class="status" aria-live="polite"></div>
+        <div id="progressList" class="progress-list"></div>
+      </section>
 
-    </div>
-    <div id="aplayer" class="aplayer" data-order="random" data-id="20173709" data-server="netease" data-type="playlist" data-fixed="true" data-autoplay="true" data-volume="0.8"></div>
-    <!-- aplayer -->
+      <section class="panel library-panel">
+        <div class="panel-title library-heading"><div><h2>图片管理</h2><p>查看已上传图片，复制链接或删除文件。</p></div><button class="btn outline small" id="refreshBtn" type="button">↻ 刷新</button></div>
+        <div id="gallery" class="gallery"><div class="empty">登录后加载图片列表…</div></div>
+      </section>
+      <div class="footer-actions"><span id="countLabel">图片由 Cloudflare R2 存储</span><button class="text-btn" id="logoutBtn" type="button">退出登录</button></div>
+    </section>
 
+    <footer>© <span id="year"></span> Liranqing ImageBed <span>·</span> Powered by Cloudflare R2</footer>
+  </main>
 
-
-    <script src="https://cdn.staticfile.org/jquery/3.2.1/jquery.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/aplayer@1.10.1/dist/APlayer.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/meting@1.2.0/dist/Meting.min.js"></script>
-    <!-- end_aplayer -->
-    <script src="https://cdn.staticfile.org/popper.js/1.15.0/umd/popper.min.js"></script>
-    <script defer src="https://cdn.staticfile.org/twitter-bootstrap/4.4.1/js/bootstrap.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/gh/kaygb/kaygb@master/layer/layer.js"></script>
-    <script src="https://cdn.jsdelivr.net/gh/kaygb/kaygb@master/js/v3.js"></script>
-    <script>
-        //弹出一个页面层
-        $('#kaygb-blog').on('click', function() {
-            layer.open({
-                type: 2,
-                title: '理想阁论坛li325.com',
-                shadeClose: true,
-                shade: false,
-                maxmin: true, //开启最大化最小化按钮
-                area: ['80%', '100%'],
-                content: 'https://www.li325.com'
-            });
-        });
-        $('#kaygb-mail').on('click', function() {
-            layer.open({
-                type: 2,
-                title: '理想阁论坛www.li325.com',
-                shadeClose: true,
-                shade: false,
-                maxmin: true, //开启最大化最小化按钮
-                area: ['80%', '100%'],
-                content: 'https://li325.com'
-            });
-        });
-    </script>
-
+  <dialog id="resultDialog" class="result-dialog">
+    <form method="dialog"><button class="dialog-close" aria-label="关闭">×</button></form>
+    <p class="eyebrow">UPLOAD COMPLETE</p><h2>图片已上传</h2>
+    <div id="resultItems"></div>
+    <button class="btn primary full" id="copyAllBtn" type="button">复制全部 Markdown</button>
+  </dialog>
+  <script src="./app.js" defer></script>
+</body>
 </html>
