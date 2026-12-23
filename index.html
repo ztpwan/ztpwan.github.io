@@ -1,66 +1,84 @@
-<!doctype html>
-<html lang="zh-CN">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="theme-color" content="#f7f8fc">
-  <meta name="description" content="Liranqing ImageBed - Markdown 图片托管">
-  <title>图片托管中心 · Liranqing ImageBed</title>
-  <link rel="stylesheet" href="./style.css">
-</head>
-<body>
-  <main class="shell">
-    <header class="topbar">
-      <a class="brand" href="./"><span class="brand-mark">L</span><span>Liranqing <b>ImageBed</b></span></a>
-      <span class="secure"><i></i> 私人管理 · 图片公开访问</span>
-    </header>
 
-    <section class="hero">
-      <p class="eyebrow">PERSONAL IMAGE HOSTING</p>
-      <h1>让图片分享更简单<span>.</span></h1>
-      <p class="sub">上传图片，自动生成 Markdown、HTML 和图片直链。</p>
-    </section>
+/* ===== 梦幻星空渐变背景 ===== */
+body {
+    min-height: 100vh;
+    padding: 140px 20px;
 
-    <section class="panel login-panel" id="loginPanel">
-      <div class="panel-title"><div><h2>管理员登录</h2><p>仅管理员可以上传、查看和删除图片。</p></div><span class="lock">⌑</span></div>
-      <form id="loginForm" class="login-row">
-        <label class="sr-only" for="password">管理员密码</label>
-        <input id="password" type="password" autocomplete="current-password" placeholder="输入 Cloudflare 管理员密码" required>
-        <button class="btn primary" type="submit">登录管理</button>
-      </form>
-      <p class="hint" id="loginHint">密码只保存在当前浏览器标签页，不会写入 GitHub。</p>
-    </section>
+    background:
+        radial-gradient(
+            circle at 15% 15%,
+            rgba(116, 91, 255, 0.35),
+            transparent 35%
+        ),
+        radial-gradient(
+            circle at 85% 20%,
+            rgba(255, 105, 180, 0.25),
+            transparent 32%
+        ),
+        radial-gradient(
+            circle at 50% 85%,
+            rgba(44, 160, 255, 0.25),
+            transparent 38%
+        ),
+        linear-gradient(
+            135deg,
+            #090d20 0%,
+            #171536 45%,
+            #101b38 100%
+        );
 
-    <section id="appPanel" hidden>
-      <section class="panel upload-panel">
-        <div class="panel-title"><div><h2>上传图片</h2><p>支持 PNG、JPG、GIF、WebP，单张最大 10 MB。</p></div><span class="pill">R2 STORAGE</span></div>
-        <input id="fileInput" type="file" accept="image/png,image/jpeg,image/gif,image/webp" multiple hidden>
-        <div id="dropzone" class="dropzone" tabindex="0" role="button" aria-label="选择或拖拽图片上传">
-          <div class="upload-icon">↑</div>
-          <strong>拖拽图片到这里</strong>
-          <span>或点击选择文件 · 支持多张上传</span>
-          <button class="btn outline" id="chooseBtn" type="button">选择图片</button>
-        </div>
-        <div id="uploadStatus" class="status" aria-live="polite"></div>
-        <div id="progressList" class="progress-list"></div>
-      </section>
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
 
-      <section class="panel library-panel">
-        <div class="panel-title library-heading"><div><h2>图片管理</h2><p>查看已上传图片，复制链接或删除文件。</p></div><button class="btn outline small" id="refreshBtn" type="button">↻ 刷新</button></div>
-        <div id="gallery" class="gallery"><div class="empty">登录后加载图片列表…</div></div>
-      </section>
-      <div class="footer-actions"><span id="countLabel">图片由 Cloudflare R2 存储</span><button class="text-btn" id="logoutBtn" type="button">退出登录</button></div>
-    </section>
+/* ===== 柔和星光装饰 ===== */
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: -1;
 
-    <footer>© <span id="year"></span> Liranqing ImageBed <span>·</span> Powered by Cloudflare R2</footer>
-  </main>
+    background-image:
+        radial-gradient(rgba(255,255,255,.8) 1px, transparent 1px),
+        radial-gradient(rgba(180,170,255,.6) 1px, transparent 1px);
 
-  <dialog id="resultDialog" class="result-dialog">
-    <form method="dialog"><button class="dialog-close" aria-label="关闭">×</button></form>
-    <p class="eyebrow">UPLOAD COMPLETE</p><h2>图片已上传</h2>
-    <div id="resultItems"></div>
-    <button class="btn primary full" id="copyAllBtn" type="button">复制全部 Markdown</button>
-  </dialog>
-  <script src="./app.js" defer></script>
-</body>
-</html>
+    background-size: 90px 90px, 140px 140px;
+    background-position: 0 0, 40px 60px;
+    opacity: .22;
+}
+
+/* ===== 手机端背景适配 ===== */
+@media screen and (max-width:730px) {
+    body {
+        min-height: 100vh;
+        padding: 25px 15px;
+
+        background:
+            radial-gradient(
+                circle at 10% 5%,
+                rgba(116, 91, 255, .30),
+                transparent 38%
+            ),
+            radial-gradient(
+                circle at 95% 35%,
+                rgba(255, 105, 180, .20),
+                transparent 35%
+            ),
+            radial-gradient(
+                circle at 40% 90%,
+                rgba(44, 160, 255, .22),
+                transparent 40%
+            ),
+            linear-gradient(
+                160deg,
+                #090d20,
+                #171536 55%,
+                #101b38
+            );
+
+        background-attachment: scroll;
+        background-size: cover;
+    }
+}
