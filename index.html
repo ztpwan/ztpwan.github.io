@@ -1,84 +1,611 @@
 
-/* ===== 梦幻星空渐变背景 ===== */
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>李苒晴学习社 - www.li325.com 更优质的资源资讯发布社区！</title>
+<meta name="renderer" content="webkit">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width,initial-scale=1,minimum-scale=1,maximum-scale=1,user-scalable=no">
+<meta name="author" content="413752269">
+<meta name="keywords" content="理想阁论坛,理想阁社区,晨煜素材资源库,李苒晴学习社,在线SVG头像生成器">
+<meta name="description" content="李苒晴学习社,理想阁社区,理想阁论坛,晨煜素材资源库,在线SVG头像生成器">
+
+<link rel="icon" type="image/x-icon" href="https://www.li325.com/favicon.ico">
+<link rel="shortcut icon" href="https://www.li325.com/favicon.ico">
+<link rel="apple-touch-icon" sizes="180x180" href="https://www.li325.com/favicon.ico">
+<link rel="canonical" href="https://www.li325.com/">
+
+<meta name="theme-color" content="#3875ff">
+<meta name="applicable-device" content="pc,mobile">
+<meta name="format-detection" content="telephone=no">
+<meta name="robots" content="index,follow">
+
+<meta itemprop="name" content="理想阁论坛 - 更优质的资源资讯发布社区">
+<meta itemprop="image" content="https://www.li325.com/data/attachment/common/template/boardimg_20260116usc0zca8.svg">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="理想阁论坛">
+<meta property="og:title" content="理想阁论坛 - www.li325.com 更优质的资源资讯发布社区！">
+<meta property="og:description" content="理想阁论坛,理想阁社区,晨煜素材资源库,李苒晴学习社,在线SVG头像生成器">
+<meta property="og:url" content="https://www.li325.com/">
+<meta property="og:image" content="https://www.li325.com/data/attachment/common/template/boardimg_20260116usc0zca8.svg">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="理想阁论坛 - 更优质的资源资讯发布社区">
+<meta name="twitter:description" content="理想阁论坛,理想阁社区,晨煜素材资源库,李苒晴学习社">
+<meta name="twitter:image" content="https://www.li325.com/data/attachment/common/template/boardimg_20260116usc0zca8.svg">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    font-family: "微软雅黑", sans-serif;
+    box-sizing: border-box;
+}
+
+/* ===== 彩色动态渐变背景 ===== */
+html {
+    min-height: 100%;
+    background: #8b7cff;
+}
+
 body {
     min-height: 100vh;
-    padding: 140px 20px;
+    padding: 140px 20px 80px;
+    position: relative;
+    isolation: isolate;
+    overflow-x: hidden;
 
-    background:
-        radial-gradient(
-            circle at 15% 15%,
-            rgba(116, 91, 255, 0.35),
-            transparent 35%
-        ),
-        radial-gradient(
-            circle at 85% 20%,
-            rgba(255, 105, 180, 0.25),
-            transparent 32%
-        ),
-        radial-gradient(
-            circle at 50% 85%,
-            rgba(44, 160, 255, 0.25),
-            transparent 38%
-        ),
-        linear-gradient(
-            135deg,
-            #090d20 0%,
-            #171536 45%,
-            #101b38 100%
-        );
+    background: linear-gradient(
+        125deg,
+        #ff758c,
+        #ffb36b,
+        #ffe477,
+        #7ee8c5,
+        #64c9ff,
+        #8d8bff,
+        #d78bff,
+        #ff8fbd,
+        #ff758c
+    );
 
-    background-attachment: fixed;
-    background-repeat: no-repeat;
-    background-size: cover;
+    background-size: 400% 400%;
+    animation: gradientFlow 18s ease infinite;
 }
 
-/* ===== 柔和星光装饰 ===== */
-body::before {
-    content: "";
-    position: fixed;
-    inset: 0;
-    pointer-events: none;
-    z-index: -1;
-
-    background-image:
-        radial-gradient(rgba(255,255,255,.8) 1px, transparent 1px),
-        radial-gradient(rgba(180,170,255,.6) 1px, transparent 1px);
-
-    background-size: 90px 90px, 140px 140px;
-    background-position: 0 0, 40px 60px;
-    opacity: .22;
-}
-
-/* ===== 手机端背景适配 ===== */
-@media screen and (max-width:730px) {
-    body {
-        min-height: 100vh;
-        padding: 25px 15px;
-
-        background:
-            radial-gradient(
-                circle at 10% 5%,
-                rgba(116, 91, 255, .30),
-                transparent 38%
-            ),
-            radial-gradient(
-                circle at 95% 35%,
-                rgba(255, 105, 180, .20),
-                transparent 35%
-            ),
-            radial-gradient(
-                circle at 40% 90%,
-                rgba(44, 160, 255, .22),
-                transparent 40%
-            ),
-            linear-gradient(
-                160deg,
-                #090d20,
-                #171536 55%,
-                #101b38
-            );
-
-        background-attachment: scroll;
-        background-size: cover;
+/* 背景颜色流动 */
+@keyframes gradientFlow {
+    0% {
+        background-position: 0% 50%;
+    }
+    25% {
+        background-position: 100% 50%;
+    }
+    50% {
+        background-position: 100% 100%;
+    }
+    75% {
+        background-position: 0% 100%;
+    }
+    100% {
+        background-position: 0% 50%;
     }
 }
+
+/* ===== 背景柔和光斑 ===== */
+body::before,
+body::after {
+    content: "";
+    position: fixed;
+    pointer-events: none;
+    z-index: -1;
+    border-radius: 50%;
+    filter: blur(65px);
+    opacity: .42;
+}
+
+body::before {
+    width: 420px;
+    height: 420px;
+    left: -100px;
+    top: 5%;
+    background: rgba(255,255,255,.75);
+    animation: floatOne 12s ease-in-out infinite alternate;
+}
+
+body::after {
+    width: 480px;
+    height: 480px;
+    right: -120px;
+    bottom: 0;
+    background: rgba(255,220,255,.8);
+    animation: floatTwo 15s ease-in-out infinite alternate;
+}
+
+@keyframes floatOne {
+    from {
+        transform: translate(0, 0);
+    }
+    to {
+        transform: translate(150px, 120px);
+    }
+}
+
+@keyframes floatTwo {
+    from {
+        transform: translate(0, 0);
+    }
+    to {
+        transform: translate(-130px, -100px);
+    }
+}
+
+/* ===== 公告区域 ===== */
+.gonggao {
+    width: 100%;
+    max-width: 350px;
+    margin: 0 auto 20px;
+    background: rgba(255,255,255,.92);
+    border-radius: 20px;
+    padding: 10px;
+
+    box-shadow: 0 12px 35px rgba(40,40,100,.15);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+}
+
+.JabiTg {
+    width: 100%;
+    display: block;
+    height: auto;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+/* ===== 主体卡片 ===== */
+.main {
+    width: 100%;
+    max-width: 350px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.item {
+    flex: 1;
+    width: 0;
+    height: 480px;
+    border-radius: 15px;
+    position: relative;
+    padding: 5px 30px;
+
+    box-shadow:
+        0 18px 45px rgba(35,65,160,.25),
+        0 5px 15px rgba(0,0,0,.08);
+
+    border: 1px solid rgba(255,255,255,.3);
+}
+
+.item img {
+    height: 100px;
+    width: 100px;
+    padding: 10px;
+    border-radius: 15px;
+    display: block;
+    margin: 0 auto;
+}
+
+.item h3 {
+    color: #FFF;
+    text-align: center;
+    font-size: 24px;
+    line-height: 45px;
+    margin-top: 0;
+}
+
+.item p {
+    color: #FFF;
+    line-height: 25px;
+    font-size: 12px;
+    margin-top: 10px;
+}
+
+.item .btns,
+.item .btns1 {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.item a {
+    text-decoration: none;
+    display: block;
+    width: 250px;
+    line-height: 38px;
+    text-align: center;
+    border-radius: 100px;
+    background: #FFF;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: .25s ease;
+}
+
+.item a:hover {
+    opacity: .85;
+    transform: translateY(-2px);
+}
+
+/* ===== 按钮动画 ===== */
+@keyframes shake_button {
+    0% {transform:translateX(3px) rotate(1deg)}
+    2.5% {transform:translateX(-3px) rotate(-1deg)}
+    5% {transform:translateX(3px) rotate(1deg)}
+    7.5% {transform:translateX(-3px) rotate(-1deg)}
+    10% {transform:translateX(2px) rotate(1deg)}
+    12.5% {transform:translateX(-2px) rotate(-1deg)}
+    15% {transform:translateX(2px) rotate(1deg)}
+    17.5% {transform:translateX(-2px) rotate(-1deg)}
+    20% {transform:translateX(1px) rotate(1deg)}
+    22.5% {transform:translateX(-1px) rotate(-1deg)}
+    25% {transform:translateX(0) rotate(0deg)}
+}
+
+/* ===== 弹窗 ===== */
+.mask {
+    display: none;
+    position: fixed;
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0,0,0,.55);
+    z-index: 99;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.mask.show {
+    display: flex;
+}
+
+.dialog {
+    width: 100%;
+    max-width: 360px;
+    background: #fff;
+    border-radius: 16px;
+    padding: 20px;
+    text-align: center;
+    position: relative;
+    max-height: 90vh;
+    overflow: auto;
+}
+
+.dialog h3 {
+    font-size: 18px;
+    color: #333;
+    margin-bottom: 6px;
+}
+
+.dialog .tip {
+    font-size: 12px;
+    color: #888;
+    margin-bottom: 14px;
+    line-height: 1.6;
+}
+
+.dialog .close {
+    position: absolute;
+    right: 14px;
+    top: 10px;
+    font-size: 22px;
+    color: #999;
+    cursor: pointer;
+    line-height: 1;
+}
+
+.dialog .close:hover {
+    color: #333;
+}
+
+.dialog input[type=file] {
+    display: block;
+    width: 100%;
+    font-size: 12px;
+    margin-bottom: 14px;
+}
+
+.dialog .preview {
+    width: 120px;
+    height: 120px;
+    margin: 0 auto 14px;
+    border: 1px dashed #ddd;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    background: #fafafa;
+}
+
+.dialog .preview img {
+    width: 120px;
+    height: 120px;
+    display: block;
+}
+
+.dialog .preview span {
+    font-size: 12px;
+    color: #bbb;
+}
+
+.dialog button {
+    width: 100%;
+    line-height: 40px;
+    border: 0;
+    border-radius: 100px;
+    background: #3875ff;
+    color: #fff;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.dialog button:hover {
+    opacity: .85;
+}
+
+/* ===== 手机和平板适配 ===== */
+@media screen and (max-width:730px) {
+    body {
+        padding: 25px 15px 45px;
+        background-size: 350% 350%;
+        animation-duration: 24s;
+    }
+
+    body::before {
+        width: 260px;
+        height: 260px;
+        left: -100px;
+        top: 5%;
+        filter: blur(55px);
+    }
+
+    body::after {
+        width: 280px;
+        height: 280px;
+        right: -100px;
+        bottom: 5%;
+        filter: blur(55px);
+    }
+
+    .gonggao {
+        max-width: 430px;
+        margin-bottom: 18px;
+    }
+
+    .main {
+        display: block;
+        max-width: 430px;
+    }
+
+    .item {
+        width: 100%;
+        height: auto;
+        min-height: 0;
+        padding: 20px 30px;
+        margin: 0 0 15px 0 !important;
+        transform: scale(1) !important;
+    }
+
+    .item a {
+        width: 100%;
+        max-width: 250px;
+    }
+}
+
+/* ===== 小屏手机适配 ===== */
+@media screen and (max-width:380px) {
+    body {
+        padding: 18px 10px 35px;
+    }
+
+    .item {
+        padding: 20px 18px;
+    }
+
+    .item h3 {
+        font-size: 21px;
+    }
+
+    .item a {
+        font-size: 13px;
+    }
+}
+
+/* ===== 尊重系统减少动态效果设置 ===== */
+@media (prefers-reduced-motion: reduce) {
+    body,
+    body::before,
+    body::after {
+        animation: none !important;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="gonggao">
+    <a target="_blank" rel="noopener noreferrer" href="https://www.li325.com/">
+        <img class="JabiTg" src="https://www.li325.com/data/attachment/common/template/boardimg_20260116usc0zca8.svg">
+    </a>
+</div>
+
+<div class="main">
+    <div class="item" style="background:linear-gradient(to right,rgb(64,153,255),rgb(56,114,255));z-index:3;transform:scale(1);">
+
+        <img src="https://liranqing.infinityfree.me/htdocs/var/resizes/%E7%90%86%E6%83%B3%E9%98%81%E5%9B%BE%E6%BA%90%E5%AD%98%E5%82%A8/%E6%9C%AA%E5%91%BD%E5%90%8D%2821%29.jpg?m=1786188905">
+
+        <h3>李苒晴学习社欢迎你</h3>
+
+        <p style="color:#FFF;text-align:center;">
+            晨煜素材资源库业务合作可联系
+        </p>
+
+        <div class="btns1">
+            <a style="color:#3875ff;animation:shake_button 3s linear 0s infinite normal none running;"
+               href="https://www.li325.com/"
+               target="_blank"
+               rel="noopener noreferrer">
+                理想阁论坛（每日更新）
+            </a>
+        </div>
+
+        <div class="btns">
+            <a style="color:#3875ff;animation:shake_button 3s linear 0s infinite normal none running;"
+               href="https://www.li325.com/"
+               target="_blank"
+               rel="noopener noreferrer">
+                微信公众号：李苒晴学习社
+            </a>
+        </div>
+
+        <div class="btns">
+            <a style="color:#3875ff;animation:shake_button 3s linear 0s infinite normal none running;"
+               href="https://www.li325.com/"
+               target="_blank"
+               rel="noopener noreferrer">
+                客服微信：GJY58TC
+            </a>
+        </div>
+
+        <div class="btns">
+            <a style="color:#3875ff;animation:shake_button 3s linear 0s infinite normal none running;"
+               href="https://www.li325.com/"
+               target="_blank"
+               rel="noopener noreferrer">
+                客服QQ：413752269
+            </a>
+        </div>
+
+        <!-- SVG头像生成器按钮 -->
+        <div class="btns">
+            <a style="color:#3875ff;"
+               href="javascript:void(0)"
+               id="openAvatar">
+                在线SVG头像生成器
+            </a>
+        </div>
+
+    </div>
+</div>
+
+<!-- SVG头像生成器弹窗 -->
+<div class="mask" id="avatarMask">
+    <div class="dialog">
+
+        <span class="close" id="closeAvatar">&times;</span>
+
+        <h3>SVG头像生成器</h3>
+
+        <p class="tip">
+            选择一张图片，自动生成 120×120 的 SVG 头像<br>
+            （图片本身会转成 base64 内嵌进 SVG）
+        </p>
+
+        <input type="file" id="avatarFile" accept="image/gif,image/jpeg,image/png">
+
+        <div class="preview" id="avatarPreview">
+            <span>预览区</span>
+        </div>
+
+        <button id="avatarDownload">下载 noavatar.svg</button>
+
+    </div>
+</div>
+
+<script>
+(function(){
+
+    var mask = document.getElementById('avatarMask');
+    var file = document.getElementById('avatarFile');
+    var prev = document.getElementById('avatarPreview');
+    var svgUrl = '';
+
+    function openBox(){
+        mask.classList.add('show');
+    }
+
+    function closeBox(){
+        mask.classList.remove('show');
+    }
+
+    document.getElementById('openAvatar').onclick = function(e){
+        e.preventDefault();
+        openBox();
+    };
+
+    document.getElementById('closeAvatar').onclick = closeBox;
+
+    mask.onclick = function(e){
+        if(e.target === mask) closeBox();
+    };
+
+    document.addEventListener('keydown', function(e){
+        if(e.key === 'Escape') closeBox();
+    });
+
+    file.addEventListener('change', function(){
+
+        var f = this.files[0];
+        if(!f) return;
+
+        var reader = new FileReader();
+
+        reader.onload = function(){
+
+            var svg =
+                '<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="120" height="120">'
+                + '<image xlink:href="' + reader.result + '" height="120" width="120"/></svg>';
+
+            var blob = new Blob([svg], {
+                type:'image/svg+xml'
+            });
+
+            if(svgUrl) URL.revokeObjectURL(svgUrl);
+
+            svgUrl = URL.createObjectURL(blob);
+
+            prev.innerHTML = '<img src="' + svgUrl + '">';
+        };
+
+        reader.readAsDataURL(f);
+    });
+
+    document.getElementById('avatarDownload').onclick = function(){
+
+        if(!svgUrl){
+            alert('请先选择一张图片');
+            return;
+        }
+
+        var a = document.createElement('a');
+
+        a.href = svgUrl;
+        a.download = 'noavatar.svg';
+
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+    };
+
+})();
+</script>
+
+</body>
+</html>
