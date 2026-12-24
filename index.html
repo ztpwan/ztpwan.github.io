@@ -519,6 +519,11 @@ body::after {
             总访问量：<span id="busuanzi_value_site_pv">--</span> 次
         </p>
 
+        <!-- 北京时间 -->
+        <p class="visitor">
+            北京时间：<span id="beijingTime">加载中...</span>
+        </p>
+
     </div>
 </div>
 
@@ -620,6 +625,36 @@ body::after {
         a.click();
         document.body.removeChild(a);
     };
+
+})();
+</script>
+
+<!-- 北京时间：固定按东八区显示，访客在国外看到的也是北京时间 -->
+<script>
+(function(){
+
+    var el = document.getElementById('beijingTime');
+
+    function pad(n){
+        return n < 10 ? '0' + n : n;
+    }
+
+    function update(){
+        // 在 UTC 时间上加 8 小时，再按 UTC 读取
+        var d = new Date(Date.now() + 8 * 3600 * 1000);
+        var week = '日一二三四五六'.charAt(d.getUTCDay());
+
+        el.textContent =
+            d.getUTCFullYear() + '-' +
+            pad(d.getUTCMonth() + 1) + '-' +
+            pad(d.getUTCDate()) + ' ' +
+            pad(d.getUTCHours()) + ':' +
+            pad(d.getUTCMinutes()) + ':' +
+            pad(d.getUTCSeconds()) + ' 星期' + week;
+    }
+
+    update();
+    setInterval(update, 1000);
 
 })();
 </script>
